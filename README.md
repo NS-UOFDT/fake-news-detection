@@ -1,4 +1,4 @@
-# Fake News Detection Project 📰
+# Fake News Detection Project 
 
 ## Overview
 
@@ -28,7 +28,7 @@ A fully accessible, performant public API deployed via Google Cloud Run allows e
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technologies Used | Role |
 | :--- | :--- | :--- |
@@ -58,7 +58,6 @@ The API is deployed on Google Cloud Run and accepts a single `POST` request with
   "text": "Your news article text here"
 }
 
-This is the complete and highly polished README.md presented as a single file.
 
 Markdown
 
