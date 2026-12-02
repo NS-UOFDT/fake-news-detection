@@ -45,8 +45,6 @@ A fully accessible, performant public API deployed via Google Cloud Run allows e
 
 The API is deployed on Google Cloud Run and accepts a single `POST` request with the news article text.
 
-**Base URL:**
-`https://fake-news-api-825158127731.us-central1.run.app`
 
 ### `POST /predict`
 
